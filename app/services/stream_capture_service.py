@@ -104,7 +104,9 @@ def capture_measurement(
         "water_cut": bool(water_cut),
         "height_calc_mode": height_calc_mode,
         "height_percentile": float(height_percentile),
-        "height_scale": stream_config.height_scale,
+        # The video service stores high_scale and applies it to average and peak height.
+        # Capture must keep height_scale at 1 so that coefficient is not applied twice.
+        "height_scale": 1.0,
         "height_offset": stream_config.height_offset,
         "lw_height_mm": float(lw_height_mm),
     }

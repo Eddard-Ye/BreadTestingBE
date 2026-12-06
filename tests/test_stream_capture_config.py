@@ -111,7 +111,8 @@ def test_capture_measurement_forwards_height_calibration(
     )
     assert response.status_code == 200
     assert captured["url"] == "http://10.0.0.8:9001/capture"
-    assert captured["json"]["height_scale"] == 1.1
+    # high_scale is stored by the video service. Capture keeps a second scale from being applied.
+    assert captured["json"]["height_scale"] == 1.0
     assert captured["json"]["height_offset"] == 0.5
     assert captured["json"]["lw_height_mm"] == 0.0
 

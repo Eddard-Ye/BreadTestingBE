@@ -6,6 +6,6 @@
 .text-confirm-name{font-size:3rem;line-height:1.15}
 .text-confirm-value{font-size:1.75rem;line-height:1.25}
 .text-red-alert{color:#ff1a1a}
-.confirm-oor{display:inline-block;margin-left:.45rem;font-size:3.5rem;line-height:1;font-weight:800;color:#ff1a1a;text-shadow:0 0 8px #ff2424,0 0 18px rgba(255,0,0,.95),0 0 28px rgba(255,40,40,.75)}
+.confirm-oor{display:inline-block;margin-left:.45rem;font-size:3.5rem;line-height:1.15;font-weight:700;color:#ff1a1a;text-shadow:none;-webkit-font-smoothing:antialiased}
 
 .h-16{height:calc(var(--spacing)*16)}
